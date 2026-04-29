@@ -1,0 +1,13 @@
+{
+  "name": "vk-echo-bot",
+  "version": "1.0.0",
+  "description": "Simple VK echo bot built with vk-io",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "dotenv": "latest",
+    "vk-io": "latest"
+  }
+}
